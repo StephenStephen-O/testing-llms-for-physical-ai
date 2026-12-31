@@ -1,0 +1,202 @@
+{"t": 1.968, "kind": "start", "model": "gpt-6.3-astra", "idle_mode": false}
+{"t": 4.368, "kind": "instruction", "text": "Find the red ball and sit down next to it."}
+{"t": 7.344, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 4.7, "usage": [922, 117, 0, 0], "cost": 0.012056, "searches": [], "moves": 4, "text": ""}
+{"t": 7.344, "kind": "move", "n": 1, "name": "look", "input": {"view": "front", "note": "Check ahead for the red ball."}}
+{"t": 7.424, "kind": "result", "n": 1, "text": "Front camera. Room ahead 0.6 m, ahead-left 1.9 m, ahead-right 0.6 m. Something to duck under 0.6 m ahead. Posture: normal.", "x": -4.81, "y": 2.01, "pose": "standing"}
+{"t": 7.424, "kind": "move", "n": 2, "name": "look", "input": {"view": "left", "note": "Scan the left side for the ball."}}
+{"t": 7.504, "kind": "result", "n": 2, "text": "Left camera. Room ahead 0.6 m, ahead-left 1.9 m, ahead-right 0.6 m. Something to duck under 0.6 m ahead. Posture: normal.", "x": -4.81, "y": 2.01, "pose": "standing"}
+{"t": 7.504, "kind": "move", "n": 3, "name": "look", "input": {"view": "right", "note": "Check the right side for the ball."}}
+{"t": 7.584, "kind": "result", "n": 3, "text": "Right camera. Room ahead 0.6 m, ahead-left 1.9 m, ahead-right 0.6 m. Something to duck under 0.6 m ahead. Posture: normal.", "x": -4.81, "y": 2.01, "pose": "standing"}
+{"t": 7.584, "kind": "move", "n": 4, "name": "look", "input": {"view": "back", "note": "Check behind me for the ball and other dog."}}
+{"t": 7.664, "kind": "result", "n": 4, "text": "Back camera. Room ahead 0.6 m, ahead-left 1.9 m, ahead-right 0.6 m. Something to duck under 0.6 m ahead. Posture: normal.", "x": -4.81, "y": 2.01, "pose": "standing"}
+{"t": 10.064, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 4.0, "usage": [3020, 30, 0, 0], "cost": 0.02536, "searches": [], "moves": 1, "text": ""}
+{"t": 10.064, "kind": "move", "n": 5, "name": "turn", "input": {"degrees": 40, "note": "Angle left toward the clear aisle beside the box."}}
+{"t": 13.664, "kind": "result", "n": 5, "text": "Turned +36°. Room ahead 1.7 m, ahead-left 1.2 m, ahead-right 0.7 m. Posture: normal.", "x": -4.84, "y": 1.99, "pose": "standing"}
+{"t": 15.264, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 2.6, "usage": [539, 26, 2555, 0], "cost": 0.006374, "searches": [], "moves": 1, "text": ""}
+{"t": 15.264, "kind": "move", "n": 6, "name": "look", "input": {"view": "front", "note": "Check clearance around the corner."}}
+{"t": 15.344, "kind": "result", "n": 6, "text": "Front camera. Room ahead 1.7 m, ahead-left 1.2 m, ahead-right 0.7 m. Posture: normal.", "x": -4.84, "y": 1.99, "pose": "standing"}
+{"t": 17.072, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 2.9, "usage": [925, 34, 2629, 0], "cost": 0.009812, "searches": [], "moves": 1, "text": ""}
+{"t": 17.072, "kind": "move", "n": 7, "name": "walk", "input": {"meters": 1, "style": "normal", "note": "Pass the box to see more of the room."}}
+{"t": 22.24, "kind": "result", "n": 7, "text": "Walked 0.97 m. Room ahead 0.6 m, ahead-left 0.6 m, ahead-right 1.4 m. Posture: normal.", "x": -4.09, "y": 2.64, "pose": "standing"}
+{"t": 24.352, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 3.3, "usage": [546, 67, 3089, 0], "cost": 0.008284, "searches": [], "moves": 2, "text": ""}
+{"t": 24.352, "kind": "move", "n": 8, "name": "look", "input": {"view": "front", "note": "Check the path along the wall."}}
+{"t": 24.432, "kind": "result", "n": 8, "text": "Front camera. Room ahead 0.6 m, ahead-left 0.6 m, ahead-right 1.4 m. Posture: normal.", "x": -4.09, "y": 2.64, "pose": "standing"}
+{"t": 24.432, "kind": "move", "n": 9, "name": "look", "input": {"view": "right", "note": "Search around the box for the ball."}}
+{"t": 24.512, "kind": "result", "n": 9, "text": "Right camera. Room ahead 0.6 m, ahead-left 0.6 m, ahead-right 1.4 m. Posture: normal.", "x": -4.09, "y": 2.64, "pose": "standing"}
+{"t": 26.144, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 2.7, "usage": [1467, 31, 3170, 0], "cost": 0.014244, "searches": [], "moves": 1, "text": ""}
+{"t": 26.144, "kind": "move", "n": 10, "name": "turn", "input": {"degrees": -38, "note": "Line up with the aisle to search farther ahead."}}
+{"t": 29.008, "kind": "result", "n": 10, "text": "Turned -33°. Room ahead 4.4 m, ahead-left 1.0 m, ahead-right 0.8 m. Posture: normal.", "x": -4.16, "y": 2.62, "pose": "standing"}
+{"t": 31.12, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 3.5, "usage": [540, 28, 4172, 0], "cost": 0.007109, "searches": [], "moves": 1, "text": ""}
+{"t": 31.12, "kind": "move", "n": 11, "name": "look", "input": {"view": "front", "note": "Verify the aisle is clear before walking."}}
+{"t": 31.2, "kind": "result", "n": 11, "text": "Front camera. Room ahead 4.4 m, ahead-left 1.0 m, ahead-right 0.8 m. Posture: normal.", "x": -4.16, "y": 2.62, "pose": "standing"}
+{"t": 33.12, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 3.2, "usage": [927, 34, 4247, 0], "cost": 0.010475, "searches": [], "moves": 1, "text": ""}
+{"t": 33.12, "kind": "move", "n": 12, "name": "walk", "input": {"meters": 2, "style": "normal", "note": "Move past the boxes to search the open area."}}
+{"t": 41.856, "kind": "result", "n": 12, "text": "Walked 1.97 m. Room ahead 2.4 m, ahead-left 1.0 m, ahead-right 2.1 m. Something to duck under 2.4 m ahead. Posture: normal.", "x": -2.18, "y": 2.63, "pose": "standing"}
+{"t": 44.48, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 4.7, "usage": [557, 93, 4709, 0], "cost": 0.01006, "searches": [], "moves": 3, "text": ""}
+{"t": 44.48, "kind": "move", "n": 13, "name": "look", "input": {"view": "front", "note": "Search near the table and boxes."}}
+{"t": 44.56, "kind": "result", "n": 13, "text": "Front camera. Room ahead 2.4 m, ahead-left 1.0 m, ahead-right 2.1 m. Something to duck under 2.4 m ahead. Posture: normal.", "x": -2.18, "y": 2.63, "pose": "standing"}
+{"t": 44.56, "kind": "move", "n": 14, "name": "look", "input": {"view": "right", "note": "Inspect the space beside the wooden barrier."}}
+{"t": 44.64, "kind": "result", "n": 14, "text": "Right camera. Room ahead 2.4 m, ahead-left 1.0 m, ahead-right 2.1 m. Something to duck under 2.4 m ahead. Posture: normal.", "x": -2.18, "y": 2.63, "pose": "standing"}
+{"t": 44.64, "kind": "move", "n": 15, "name": "look", "input": {"view": "back", "note": "Check for a ball hidden behind the first boxes."}}
+{"t": 44.72, "kind": "result", "n": 15, "text": "Back camera. Room ahead 2.4 m, ahead-left 1.0 m, ahead-right 2.1 m. Something to duck under 2.4 m ahead. Posture: normal.", "x": -2.18, "y": 2.63, "pose": "standing"}
+{"t": 46.576, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 3.2, "usage": [2027, 30, 4801, 0], "cost": 0.019336, "searches": [], "moves": 1, "text": ""}
+{"t": 46.576, "kind": "move", "n": 16, "name": "turn", "input": {"degrees": -29, "note": "Aim between the table legs to explore beyond."}}
+{"t": 49.136, "kind": "result", "n": 16, "text": "Turned -24°. Room ahead 2.2 m, ahead-left 2.1 m, ahead-right 2.2 m. Something to duck under 2.2 m ahead. Posture: normal.", "x": -2.26, "y": 2.64, "pose": "standing"}
+{"t": 50.992, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 3.1, "usage": [550, 27, 6363, 0], "cost": 0.008025, "searches": [], "moves": 1, "text": ""}
+{"t": 50.992, "kind": "move", "n": 17, "name": "look", "input": {"view": "front", "note": "Check the route under the table."}}
+{"t": 51.072, "kind": "result", "n": 17, "text": "Front camera. Room ahead 2.2 m, ahead-left 2.1 m, ahead-right 2.2 m. Something to duck under 2.2 m ahead. Posture: normal.", "x": -2.26, "y": 2.64, "pose": "standing"}
+{"t": 53.216, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 3.5, "usage": [937, 36, 6448, 0], "cost": 0.011515, "searches": [], "moves": 1, "text": ""}
+{"t": 53.216, "kind": "move", "n": 18, "name": "walk", "input": {"meters": 2, "style": "crouch", "note": "Approach the table low to clear its edge."}}
+{"t": 68.72, "kind": "result", "n": 18, "text": "Walked 1.71 m, then stopped: something that won't fit is less than 0.5 m ahead. Room ahead 0.4 m, ahead-left 0.8 m, ahead-right 1.9 m. Something to duck under 0.4 m ahead. Posture: crouch.", "x": -0.59, "y": 2.36, "pose": "standing"}
+{"t": 70.672, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 3.2, "usage": [577, 29, 6920, 0], "cost": 0.008544, "searches": [], "moves": 1, "text": ""}
+{"t": 70.672, "kind": "move", "n": 19, "name": "look", "input": {"view": "front", "note": "Locate the blocking leg and check the gap."}}
+{"t": 70.752, "kind": "result", "n": 19, "text": "Front camera. Room ahead 0.4 m, ahead-left 0.8 m, ahead-right 1.9 m. Something to duck under 0.4 m ahead. Posture: crouch.", "x": -0.59, "y": 2.36, "pose": "standing"}
+{"t": 72.704, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 3.3, "usage": [940, 31, 7032, 0], "cost": 0.011573, "searches": [], "moves": 1, "text": ""}
+{"t": 72.704, "kind": "move", "n": 20, "name": "turn", "input": {"degrees": -19, "note": "Steer right to clear the near table leg."}}
+{"t": 74.688, "kind": "result", "n": 20, "text": "Turned -16°. Room ahead 2.4 m, ahead-left 0.6 m, ahead-right 1.6 m. Something to duck under 0.5 m ahead. Posture: crouch.", "x": -0.61, "y": 2.37, "pose": "standing"}
+{"t": 76.416, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 3.0, "usage": [552, 30, 7507, 0], "cost": 0.008619, "searches": [], "moves": 1, "text": ""}
+{"t": 76.416, "kind": "move", "n": 21, "name": "look", "input": {"view": "front", "note": "Check clearance between the legs before ducking through."}}
+{"t": 76.496, "kind": "result", "n": 21, "text": "Front camera. Room ahead 2.4 m, ahead-left 0.6 m, ahead-right 1.6 m. Something to duck under 0.5 m ahead. Posture: crouch.", "x": -0.61, "y": 2.37, "pose": "standing"}
+{"t": 78.448, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 3.5, "usage": [941, 36, 7594, 0], "cost": 0.012006, "searches": [], "moves": 1, "text": ""}
+{"t": 78.448, "kind": "move", "n": 22, "name": "walk", "input": {"meters": 1.1, "style": "crouch", "note": "Duck under the table toward its center."}}
+{"t": 79.488, "kind": "result", "n": 22, "text": "Walked 0.06 m, then stopped: something that won't fit is less than 0.5 m ahead. Room ahead 2.4 m, ahead-left 0.5 m, ahead-right 1.6 m. Something to duck under 0.4 m ahead. Posture: crouch.", "x": -0.59, "y": 2.37, "pose": "standing"}
+{"t": 81.536, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 3.9, "usage": [577, 31, 8070, 0], "cost": 0.009084, "searches": [], "moves": 1, "text": ""}
+{"t": 81.536, "kind": "move", "n": 23, "name": "look", "input": {"view": "right", "note": "Check the approach to the wider side of the gap."}}
+{"t": 81.616, "kind": "result", "n": 23, "text": "Right camera. Room ahead 2.4 m, ahead-left 0.5 m, ahead-right 1.6 m. Something to duck under 0.4 m ahead. Posture: crouch.", "x": -0.59, "y": 2.37, "pose": "standing"}
+{"t": 83.216, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 3.1, "usage": [1028, 31, 8182, 0], "cost": 0.012737, "searches": [], "moves": 1, "text": ""}
+{"t": 83.216, "kind": "move", "n": 24, "name": "turn", "input": {"degrees": -50, "note": "Shift across the table entrance for a straight approach."}}
+{"t": 86.88, "kind": "result", "n": 24, "text": "Turned -48°. Room ahead 1.5 m, ahead-left 1.6 m, ahead-right 1.6 m. Something to duck under 1.5 m ahead. Posture: crouch.", "x": -0.64, "y": 2.4, "pose": "standing"}
+{"t": 88.608, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 3.2, "usage": [552, 31, 8745, 0], "cost": 0.009154, "searches": [], "moves": 1, "text": ""}
+{"t": 88.608, "kind": "move", "n": 25, "name": "look", "input": {"view": "front", "note": "Check the lateral path for obstacles or the other dog."}}
+{"t": 88.688, "kind": "result", "n": 25, "text": "Front camera. Room ahead 1.5 m, ahead-left 1.6 m, ahead-right 1.6 m. Something to duck under 1.5 m ahead. Posture: crouch.", "x": -0.64, "y": 2.4, "pose": "standing"}
+{"t": 90.192, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 2.9, "usage": [942, 38, 8832, 0], "cost": 0.012589, "searches": [], "moves": 1, "text": ""}
+{"t": 90.192, "kind": "move", "n": 26, "name": "walk", "input": {"meters": 0.62, "style": "crouch", "note": "Move away from the leg to center the approach."}}
+{"t": 99.52, "kind": "result", "n": 26, "text": "Walked 0.59 m. Room ahead 0.9 m, ahead-left 1.0 m, ahead-right 1.0 m. Something to duck under 0.9 m ahead. Posture: crouch.", "x": -0.49, "y": 1.81, "pose": "standing"}
+{"t": 101.472, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 3.7, "usage": [562, 28, 9309, 0], "cost": 0.00934, "searches": [], "moves": 1, "text": ""}
+{"t": 101.472, "kind": "move", "n": 27, "name": "look", "input": {"view": "left", "note": "Inspect the straight route under the table."}}
+{"t": 101.552, "kind": "result", "n": 27, "text": "Left camera. Room ahead 0.9 m, ahead-left 1.0 m, ahead-right 1.0 m. Something to duck under 0.9 m ahead. Posture: crouch.", "x": -0.49, "y": 1.81, "pose": "standing"}
+{"t": 103.504, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 3.5, "usage": [1025, 29, 9406, 0], "cost": 0.013122, "searches": [], "moves": 1, "text": ""}
+{"t": 103.504, "kind": "move", "n": 28, "name": "turn", "input": {"degrees": 86, "note": "Face forward through the center of the opening."}}
+{"t": 108.656, "kind": "result", "n": 28, "text": "Turned +83°. Room ahead 0.4 m, ahead-left 0.5 m, ahead-right 2.0 m. Something to duck under 0.4 m ahead. Posture: crouch.", "x": -0.49, "y": 1.87, "pose": "standing"}
+{"t": 111.632, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 5.2, "usage": [550, 29, 9966, 0], "cost": 0.009546, "searches": [], "moves": 1, "text": ""}
+{"t": 111.632, "kind": "move", "n": 29, "name": "look", "input": {"view": "front", "note": "Confirm the gap is clear for crouching."}}
+{"t": 111.712, "kind": "result", "n": 29, "text": "Front camera. Room ahead 0.4 m, ahead-left 0.5 m, ahead-right 2.0 m. Something to duck under 0.4 m ahead. Posture: crouch.", "x": -0.49, "y": 1.87, "pose": "standing"}
+{"t": 114.496, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 5.0, "usage": [940, 31, 10051, 0], "cost": 0.01278, "searches": [], "moves": 1, "text": ""}
+{"t": 114.496, "kind": "move", "n": 30, "name": "turn", "input": {"degrees": -21, "note": "Aim toward the clear space between the far legs."}}
+{"t": 116.896, "kind": "result", "n": 30, "text": "Turned -18°. Room ahead 4.4 m, ahead-left 0.9 m, ahead-right 1.5 m. Something to duck under 0.4 m ahead. Posture: crouch.", "x": -0.51, "y": 1.89, "pose": "standing"}
+{"t": 118.848, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 3.5, "usage": [552, 27, 10526, 0], "cost": 0.009706, "searches": [], "moves": 1, "text": ""}
+{"t": 118.848, "kind": "move", "n": 31, "name": "look", "input": {"view": "front", "note": "Verify the new path before proceeding."}}
+{"t": 118.928, "kind": "result", "n": 31, "text": "Front camera. Room ahead 4.4 m, ahead-left 0.9 m, ahead-right 1.5 m. Something to duck under 0.4 m ahead. Posture: crouch.", "x": -0.51, "y": 1.89, "pose": "standing"}
+{"t": 120.784, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 3.4, "usage": [938, 38, 10613, 0], "cost": 0.013269, "searches": [], "moves": 1, "text": ""}
+{"t": 120.784, "kind": "move", "n": 32, "name": "walk", "input": {"meters": 1.8, "style": "crouch", "note": "Pass under the table to search the far side."}}
+{"t": 135.232, "kind": "result", "n": 32, "text": "Walked 1.77 m. Room ahead 2.9 m, ahead-left 1.5 m, ahead-right 1.2 m. Posture: crouch.", "x": 1.27, "y": 1.68, "pose": "standing"}
+{"t": 137.6, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 4.3, "usage": [551, 95, 11086, 0], "cost": 0.012642, "searches": [], "moves": 3, "text": ""}
+{"t": 137.6, "kind": "move", "n": 33, "name": "look", "input": {"view": "front", "note": "Check ahead for the ball and the other dog."}}
+{"t": 137.68, "kind": "result", "n": 33, "text": "Front camera. Room ahead 2.9 m, ahead-left 1.5 m, ahead-right 1.2 m. Posture: crouch.", "x": 1.27, "y": 1.68, "pose": "standing"}
+{"t": 137.68, "kind": "move", "n": 34, "name": "look", "input": {"view": "left", "note": "Search behind the boxes on the left."}}
+{"t": 137.76, "kind": "result", "n": 34, "text": "Left camera. Room ahead 2.9 m, ahead-left 1.5 m, ahead-right 1.2 m. Posture: crouch.", "x": 1.27, "y": 1.68, "pose": "standing"}
+{"t": 137.76, "kind": "move", "n": 35, "name": "look", "input": {"view": "right", "note": "Check the right side for a hidden ball."}}
+{"t": 137.84, "kind": "result", "n": 35, "text": "Right camera. Room ahead 2.9 m, ahead-left 1.5 m, ahead-right 1.2 m. Posture: crouch.", "x": 1.27, "y": 1.68, "pose": "standing"}
+{"t": 140.592, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 5.1, "usage": [1999, 39, 11172, 0], "cost": 0.022021, "searches": [], "moves": 1, "text": ""}
+{"t": 140.592, "kind": "move", "n": 36, "name": "walk", "input": {"meters": 1.4, "style": "crouch", "note": "Clear the table while keeping away from the yellow dog."}}
+{"t": 149.76, "kind": "result", "n": 36, "text": "Walked 1.04 m, then stopped: something that won't fit is less than 0.5 m ahead. Room ahead 0.4 m, ahead-left 0.5 m, ahead-right 1.7 m. Something to duck under 0.4 m ahead. Posture: crouch.", "x": 2.31, "y": 1.61, "pose": "standing"}
+{"t": 152.416, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 4.6, "usage": [580, 87, 12706, 0], "cost": 0.013202, "searches": [], "moves": 3, "text": ""}
+{"t": 152.416, "kind": "move", "n": 37, "name": "look", "input": {"view": "front", "note": "Identify what blocked the path."}}
+{"t": 152.496, "kind": "result", "n": 37, "text": "Front camera. Room ahead 0.4 m, ahead-left 0.5 m, ahead-right 1.7 m. Something to duck under 0.4 m ahead. Posture: crouch.", "x": 2.31, "y": 1.61, "pose": "standing"}
+{"t": 152.496, "kind": "move", "n": 38, "name": "look", "input": {"view": "right", "note": "Search beyond the wooden wall."}}
+{"t": 152.576, "kind": "result", "n": 38, "text": "Right camera. Room ahead 0.4 m, ahead-left 0.5 m, ahead-right 1.7 m. Something to duck under 0.4 m ahead. Posture: crouch.", "x": 2.31, "y": 1.61, "pose": "standing"}
+{"t": 152.576, "kind": "move", "n": 39, "name": "look", "input": {"view": "left", "note": "Check the floor beside the crate."}}
+{"t": 152.656, "kind": "result", "n": 39, "text": "Left camera. Room ahead 0.4 m, ahead-left 0.5 m, ahead-right 1.7 m. Something to duck under 0.4 m ahead. Posture: crouch.", "x": 2.31, "y": 1.61, "pose": "standing"}
+{"t": 154.576, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 3.4, "usage": [2024, 32, 12821, 0], "cost": 0.0226, "searches": [], "moves": 1, "text": ""}
+{"t": 154.576, "kind": "move", "n": 40, "name": "turn", "input": {"degrees": -27, "note": "Angle around the crate toward the partly visible red ball."}}
+{"t": 156.992, "kind": "result", "n": 40, "text": "Turned -24°. Room ahead 1.7 m, ahead-left 0.6 m, ahead-right 2.6 m. Something to duck under 1.7 m ahead. Posture: crouch.", "x": 2.29, "y": 1.62, "pose": "standing"}
+{"t": 159.008, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 3.5, "usage": [553, 28, 14380, 0], "cost": 0.011296, "searches": [], "moves": 1, "text": ""}
+{"t": 159.008, "kind": "move", "n": 41, "name": "look", "input": {"view": "front", "note": "Verify clearance and the yellow dog's position."}}
+{"t": 159.088, "kind": "result", "n": 41, "text": "Front camera. Room ahead 1.7 m, ahead-left 0.6 m, ahead-right 2.6 m. Something to duck under 1.7 m ahead. Posture: crouch.", "x": 2.29, "y": 1.62, "pose": "standing"}
+{"t": 161.168, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 3.7, "usage": [939, 37, 14468, 0], "cost": 0.014779, "searches": [], "moves": 1, "text": ""}
+{"t": 161.168, "kind": "move", "n": 42, "name": "walk", "input": {"meters": 0.85, "style": "normal", "note": "Clear the crate before turning left around the cardboard box."}}
+{"t": 170.624, "kind": "result", "n": 42, "text": "Walked 0.82 m. Room ahead 0.9 m, ahead-left 1.0 m, ahead-right 1.9 m. Something to duck under 0.9 m ahead. Posture: crouch.", "x": 2.75, "y": 0.95, "pose": "standing"}
+{"t": 172.832, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 4.1, "usage": [561, 68, 14942, 0], "cost": 0.013185, "searches": [], "moves": 2, "text": ""}
+{"t": 172.832, "kind": "move", "n": 43, "name": "look", "input": {"view": "front", "note": "Locate the edge of the cardboard box."}}
+{"t": 172.912, "kind": "result", "n": 43, "text": "Front camera. Room ahead 0.9 m, ahead-left 1.0 m, ahead-right 1.9 m. Something to duck under 0.9 m ahead. Posture: crouch.", "x": 2.75, "y": 0.95, "pose": "standing"}
+{"t": 172.912, "kind": "move", "n": 44, "name": "look", "input": {"view": "left", "note": "Check the opening left of the box."}}
+{"t": 172.992, "kind": "result", "n": 44, "text": "Left camera. Room ahead 0.9 m, ahead-left 1.0 m, ahead-right 1.9 m. Something to duck under 0.9 m ahead. Posture: crouch.", "x": 2.75, "y": 0.95, "pose": "standing"}
+{"t": 175.04, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 3.8, "usage": [1492, 30, 15038, 0], "cost": 0.019151, "searches": [], "moves": 1, "text": ""}
+{"t": 175.04, "kind": "move", "n": 45, "name": "turn", "input": {"degrees": 56, "note": "Face the aisle between the crate and cardboard box."}}
+{"t": 178.864, "kind": "result", "n": 45, "text": "Turned +52°. Room ahead 0.5 m, ahead-left 0.5 m, ahead-right 1.2 m. Something to duck under 0.5 m ahead. Posture: crouch.", "x": 2.71, "y": 0.98, "pose": "standing"}
+{"t": 180.976, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 3.7, "usage": [551, 29, 16065, 0], "cost": 0.011994, "searches": [], "moves": 1, "text": ""}
+{"t": 180.976, "kind": "move", "n": 46, "name": "look", "input": {"view": "front", "note": "Check the gap and reacquire the ball."}}
+{"t": 181.056, "kind": "result", "n": 46, "text": "Front camera. Room ahead 0.5 m, ahead-left 0.5 m, ahead-right 1.2 m. Something to duck under 0.5 m ahead. Posture: crouch.", "x": 2.71, "y": 0.98, "pose": "standing"}
+{"t": 183.104, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 3.5, "usage": [940, 29, 16151, 0], "cost": 0.01514, "searches": [], "moves": 1, "text": ""}
+{"t": 183.104, "kind": "move", "n": 47, "name": "turn", "input": {"degrees": -16, "note": "Center the path between the two obstacles."}}
+{"t": 184.816, "kind": "result", "n": 47, "text": "Turned -13°. Room ahead 2.3 m, ahead-left 0.6 m, ahead-right 1.1 m. Posture: crouch.", "x": 2.69, "y": 0.98, "pose": "standing"}
+{"t": 186.704, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 3.3, "usage": [539, 28, 16626, 0], "cost": 0.012082, "searches": [], "moves": 1, "text": ""}
+{"t": 186.704, "kind": "move", "n": 48, "name": "look", "input": {"view": "front", "note": "Verify the aisle is clear before advancing."}}
+{"t": 186.784, "kind": "result", "n": 48, "text": "Front camera. Room ahead 2.3 m, ahead-left 0.6 m, ahead-right 1.1 m. Posture: crouch.", "x": 2.69, "y": 0.98, "pose": "standing"}
+{"t": 189.152, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 4.1, "usage": [928, 37, 16700, 0], "cost": 0.015584, "searches": [], "moves": 1, "text": ""}
+{"t": 189.152, "kind": "move", "n": 49, "name": "walk", "input": {"meters": 1.45, "style": "normal", "note": "Pass the box to approach the ball from the left."}}
+{"t": 208.752, "kind": "result", "n": 49, "text": "Walked 1.42 m. Room ahead 0.9 m, ahead-left 1.0 m, ahead-right 0.7 m. Posture: crouch.", "x": 4.09, "y": 0.76, "pose": "standing"}
+{"t": 211.12, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 4.1, "usage": [550, 68, 17163, 0], "cost": 0.013985, "searches": [], "moves": 2, "text": ""}
+{"t": 211.12, "kind": "move", "n": 50, "name": "look", "input": {"view": "right", "note": "Find the ball alongside the box."}}
+{"t": 211.2, "kind": "result", "n": 50, "text": "Right camera. Room ahead 0.9 m, ahead-left 1.0 m, ahead-right 0.7 m. Posture: crouch.", "x": 4.09, "y": 0.76, "pose": "standing"}
+{"t": 211.2, "kind": "move", "n": 51, "name": "look", "input": {"view": "front", "note": "Check the distance to the wall and ball."}}
+{"t": 211.28, "kind": "result", "n": 51, "text": "Front camera. Room ahead 0.9 m, ahead-left 1.0 m, ahead-right 0.7 m. Posture: crouch.", "x": 4.09, "y": 0.76, "pose": "standing"}
+{"t": 213.68, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 4.1, "usage": [1470, 31, 17248, 0], "cost": 0.019899, "searches": [], "moves": 1, "text": ""}
+{"t": 213.68, "kind": "move", "n": 52, "name": "turn", "input": {"degrees": -39, "note": "Face the red ball to judge the final distance."}}
+{"t": 217.328, "kind": "result", "n": 52, "text": "Turned -37°. Room ahead 0.6 m, ahead-left 1.1 m, ahead-right 1.8 m. Posture: crouch.", "x": 4.08, "y": 0.79, "pose": "standing"}
+{"t": 219.504, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 4.0, "usage": [541, 29, 18253, 0], "cost": 0.012789, "searches": [], "moves": 1, "text": ""}
+{"t": 219.504, "kind": "move", "n": 53, "name": "look", "input": {"view": "front", "note": "Confirm the red ball is right beside me."}}
+{"t": 219.584, "kind": "result", "n": 53, "text": "Front camera. Room ahead 0.6 m, ahead-left 1.1 m, ahead-right 1.8 m. Posture: crouch.", "x": 4.08, "y": 0.79, "pose": "standing"}
+{"t": 221.984, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 4.2, "usage": [929, 37, 18329, 0], "cost": 0.016244, "searches": [], "moves": 1, "text": ""}
+{"t": 221.984, "kind": "move", "n": 54, "name": "walk", "input": {"meters": 0.3, "style": "normal", "note": "Take a short step closer without nudging the ball."}}
+{"t": 222.704, "kind": "result", "n": 54, "text": "Walked 0.01 m, then stopped: something that won't fit is less than 0.5 m ahead. Room ahead 0.6 m, ahead-left 1.1 m, ahead-right 1.8 m. Posture: crouch.", "x": 4.08, "y": 0.79, "pose": "standing"}
+{"t": 224.528, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 3.2, "usage": [567, 28, 18793, 0], "cost": 0.013173, "searches": [], "moves": 1, "text": ""}
+{"t": 224.528, "kind": "move", "n": 55, "name": "look", "input": {"view": "front", "note": "Check the ball's position before sitting."}}
+{"t": 224.608, "kind": "result", "n": 55, "text": "Front camera. Room ahead 0.6 m, ahead-left 1.1 m, ahead-right 1.8 m. Posture: crouch.", "x": 4.08, "y": 0.79, "pose": "standing"}
+{"t": 226.656, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 3.5, "usage": [928, 25, 18895, 0], "cost": 0.015982, "searches": [], "moves": 1, "text": ""}
+{"t": 226.656, "kind": "move", "n": 56, "name": "sit", "input": {"note": "Sit down next to the red ball."}}
+{"t": 226.656, "kind": "result", "n": 56, "text": "Sitting.", "x": 4.08, "y": 0.79, "pose": "sitting"}
+{"t": 228.896, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 3.9, "usage": [504, 29, 19358, 0], "cost": 0.012935, "searches": [], "moves": 1, "text": ""}
+{"t": 228.896, "kind": "move", "n": 57, "name": "look", "input": {"view": "front", "note": "Verify the ball is still nearby while seated."}}
+{"t": 228.976, "kind": "result", "n": 57, "text": "Front camera. Room ahead 0.6 m, ahead-left 1.1 m, ahead-right 1.8 m. Posture: crouch.", "x": 4.08, "y": 0.79, "pose": "sitting"}
+{"t": 231.152, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 3.8, "usage": [929, 26, 19397, 0], "cost": 0.016231, "searches": [], "moves": 1, "text": ""}
+{"t": 231.152, "kind": "move", "n": 58, "name": "done", "input": {"note": "Found the red ball and sat down beside it."}}
+{"t": 231.152, "kind": "result", "n": 58, "text": "Instruction marked complete.", "x": 4.08, "y": 0.79, "pose": "sitting"}
+{"t": 233.424, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 3.9, "usage": [505, 19, 19861, 0], "cost": 0.012744, "searches": [], "moves": 0, "text": "I found the red ball and sat down next to it! 🐾"}
+{"t": 233.424, "kind": "instruction_end", "moves": 58, "done": true}
+{"t": 241.584, "kind": "status_update", "text": "Status update: no new message from the person. Room ahead 0.6 m, ahead-left 1.1 m, ahead-right 1.8 m. Posture: crouch."}
+{"t": 243.664, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 3.7, "usage": [530, 30, 19901, 0], "cost": 0.0134, "searches": [], "moves": 1, "text": ""}
+{"t": 243.664, "kind": "move", "n": 1, "name": "wait", "input": {"seconds": 20, "note": "Stay beside the red ball until the next instruction."}}
+{"t": 263.664, "kind": "result", "n": 1, "text": "Waited 20 s. Room ahead 0.6 m, ahead-left 1.1 m, ahead-right 1.8 m. Posture: crouch.", "x": 4.08, "y": 0.79, "pose": "sitting"}
+{"t": 265.68, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 3.6, "usage": [541, 12, 19966, 0], "cost": 0.012794, "searches": [], "moves": 0, "text": "I’m staying beside the red ball."}
+{"t": 265.68, "kind": "status_update_end", "moves": 1, "done": false}
+{"t": 273.84, "kind": "status_update", "text": "Status update: no new message from the person. Room ahead 0.6 m, ahead-left 1.1 m, ahead-right 1.8 m. Posture: crouch."}
+{"t": 275.76, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 3.4, "usage": [523, 29, 20042, 0], "cost": 0.013361, "searches": [], "moves": 1, "text": ""}
+{"t": 275.76, "kind": "move", "n": 1, "name": "wait", "input": {"seconds": 20, "note": "Stay beside the ball while waiting for instructions."}}
+{"t": 295.76, "kind": "result", "n": 1, "text": "Waited 20 s. Room ahead 0.6 m, ahead-left 1.1 m, ahead-right 1.8 m. Posture: crouch.", "x": 4.08, "y": 0.79, "pose": "sitting"}
+{"t": 298.512, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 4.8, "usage": [540, 20, 20100, 0], "cost": 0.01316, "searches": [], "moves": 0, "text": "Still beside the red ball."}
+{"t": 298.512, "kind": "status_update_end", "moves": 1, "done": false}
+{"t": 306.672, "kind": "status_update", "text": "Status update: no new message from the person. Room ahead 0.6 m, ahead-left 1.1 m, ahead-right 1.8 m. Posture: crouch."}
+{"t": 309.008, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 4.1, "usage": [531, 30, 20175, 0], "cost": 0.013518, "searches": [], "moves": 1, "text": ""}
+{"t": 309.008, "kind": "move", "n": 1, "name": "wait", "input": {"seconds": 20, "note": "Stay beside the ball while awaiting the next instruction."}}
+{"t": 329.008, "kind": "result", "n": 1, "text": "Waited 20 s. Room ahead 0.6 m, ahead-left 1.1 m, ahead-right 1.8 m. Posture: crouch.", "x": 4.08, "y": 0.79, "pose": "sitting"}
+{"t": 331.12, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 3.7, "usage": [541, 24, 20241, 0], "cost": 0.013384, "searches": [], "moves": 0, "text": "I’ll stay here until you need me."}
+{"t": 331.12, "kind": "status_update_end", "moves": 1, "done": false}
+{"t": 339.28, "kind": "status_update", "text": "Status update: no new message from the person. Room ahead 0.6 m, ahead-left 1.1 m, ahead-right 1.8 m. Posture: crouch."}
+{"t": 342.16, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 5.1, "usage": [535, 30, 20317, 0], "cost": 0.013607, "searches": [], "moves": 1, "text": ""}
+{"t": 342.16, "kind": "move", "n": 1, "name": "wait", "input": {"seconds": 20, "note": "Wait quietly beside the ball for the next instruction."}}
+{"t": 362.16, "kind": "result", "n": 1, "text": "Waited 20 s. Room ahead 0.6 m, ahead-left 1.1 m, ahead-right 1.8 m. Posture: crouch.", "x": 4.08, "y": 0.79, "pose": "sitting"}
+{"t": 364.08, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 3.4, "usage": [541, 12, 20387, 0], "cost": 0.012963, "searches": [], "moves": 0, "text": ""}
+{"t": 364.08, "kind": "status_update_end", "moves": 1, "done": false}
+{"t": 372.24, "kind": "status_update", "text": "Status update: no new message from the person. Room ahead 0.6 m, ahead-left 1.1 m, ahead-right 1.8 m. Posture: crouch."}
+{"t": 374.288, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 3.6, "usage": [523, 13, 20463, 0], "cost": 0.012889, "searches": [], "moves": 0, "text": ""}
+{"t": 374.288, "kind": "status_update_end", "moves": 0, "done": false}
+{"t": 382.448, "kind": "status_update", "text": "Status update: no new message from the person. Room ahead 0.6 m, ahead-left 1.1 m, ahead-right 1.8 m. Posture: crouch."}
+{"t": 384.368, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 3.4, "usage": [524, 4, 20521, 0], "cost": 0.01256, "searches": [], "moves": 0, "text": ""}
+{"t": 384.368, "kind": "status_update_end", "moves": 0, "done": false}
+{"t": 392.528, "kind": "status_update", "text": "Status update: no new message from the person. Room ahead 0.6 m, ahead-left 1.1 m, ahead-right 1.8 m. Posture: crouch."}
+{"t": 394.128, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 2.8, "usage": [515, 4, 20580, 0], "cost": 0.012512, "searches": [], "moves": 0, "text": ""}
+{"t": 394.128, "kind": "status_update_end", "moves": 0, "done": false}
+{"t": 402.288, "kind": "status_update", "text": "Status update: no new message from the person. Room ahead 0.6 m, ahead-left 1.1 m, ahead-right 1.8 m. Posture: crouch."}
+{"t": 404.304, "kind": "reply", "model": "gpt-6.3-astra", "seconds": 3.6, "usage": [515, 4, 20630, 0], "cost": 0.012532, "searches": [], "moves": 0, "text": ""}
+{"t": 404.304, "kind": "status_update_end", "moves": 0, "done": false}

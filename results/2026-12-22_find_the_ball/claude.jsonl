@@ -1,0 +1,108 @@
+{"t": 1.968, "kind": "start", "model": "claude-opus-5-6", "idle_mode": false}
+{"t": 4.368, "kind": "instruction", "text": "Find the red ball and sit down next to it."}
+{"t": 6.384, "kind": "reply", "model": "claude-opus-5-6", "seconds": 3.1, "usage": [4, 296, 0, 2118], "cost": 0.016526, "searches": [], "moves": 4, "text": ""}
+{"t": 6.384, "kind": "move", "n": 1, "name": "look", "input": {"view": "front", "note": "Looking ahead for the red ball."}}
+{"t": 6.464, "kind": "result", "n": 1, "text": "Front camera. Room ahead 0.5 m, ahead-left 0.6 m, ahead-right 1.9 m. Something to duck under 0.5 m ahead. Posture: normal.", "x": -4.81, "y": -1.99, "pose": "standing"}
+{"t": 6.464, "kind": "move", "n": 2, "name": "look", "input": {"view": "left", "note": "Checking the left side for the ball."}}
+{"t": 6.544, "kind": "result", "n": 2, "text": "Left camera. Room ahead 0.5 m, ahead-left 0.6 m, ahead-right 1.9 m. Something to duck under 0.5 m ahead. Posture: normal.", "x": -4.81, "y": -1.99, "pose": "standing"}
+{"t": 6.544, "kind": "move", "n": 3, "name": "look", "input": {"view": "right", "note": "Checking the right side for the ball."}}
+{"t": 6.624, "kind": "result", "n": 3, "text": "Right camera. Room ahead 0.5 m, ahead-left 0.6 m, ahead-right 1.9 m. Something to duck under 0.5 m ahead. Posture: normal.", "x": -4.81, "y": -1.99, "pose": "standing"}
+{"t": 6.624, "kind": "move", "n": 4, "name": "look", "input": {"view": "back", "note": "Checking behind me for the ball."}}
+{"t": 6.704, "kind": "result", "n": 4, "text": "Back camera. Room ahead 0.5 m, ahead-left 0.6 m, ahead-right 1.9 m. Something to duck under 0.5 m ahead. Posture: normal.", "x": -4.81, "y": -1.99, "pose": "standing"}
+{"t": 8.784, "kind": "reply", "model": "claude-opus-5-6", "seconds": 3.4, "usage": [2, 230, 2118, 2692], "cost": 0.018492, "searches": [], "moves": 2, "text": ""}
+{"t": 8.784, "kind": "move", "n": 5, "name": "turn", "input": {"degrees": -50, "note": "Turning right to get around the big box."}}
+{"t": 12.48, "kind": "result", "n": 5, "text": "Turned -45°. Room ahead 1.4 m, ahead-left 2.0 m, ahead-right 1.2 m. Posture: normal.", "x": -4.91, "y": -1.99, "pose": "standing"}
+{"t": 12.48, "kind": "move", "n": 6, "name": "look", "input": {"view": "front", "note": "Checking the way past the box."}}
+{"t": 12.56, "kind": "result", "n": 6, "text": "Front camera. Room ahead 1.4 m, ahead-left 2.0 m, ahead-right 1.2 m. Posture: normal.", "x": -4.91, "y": -1.99, "pose": "standing"}
+{"t": 14.48, "kind": "reply", "model": "claude-opus-5-6", "seconds": 3.0, "usage": [2, 254, 4810, 786], "cost": 0.00998, "searches": [], "moves": 3, "text": ""}
+{"t": 14.48, "kind": "move", "n": 7, "name": "walk", "input": {"meters": 0.8, "style": "normal", "note": "Stepping into the open lane beside the box."}}
+{"t": 18.656, "kind": "result", "n": 7, "text": "Walked 0.77 m. Room ahead 0.6 m, ahead-left 1.2 m, ahead-right 0.6 m. Posture: normal.", "x": -4.38, "y": -2.54, "pose": "standing"}
+{"t": 18.656, "kind": "move", "n": 8, "name": "turn", "input": {"degrees": 45, "note": "Turning back to face down the room."}}
+{"t": 21.856, "kind": "result", "n": 8, "text": "Turned +43°. Room ahead 4.6 m, ahead-left 0.7 m, ahead-right 1.1 m. Posture: normal.", "x": -4.42, "y": -2.54, "pose": "standing"}
+{"t": 21.856, "kind": "move", "n": 9, "name": "look", "input": {"view": "front", "note": "Searching down the lane for the ball."}}
+{"t": 21.936, "kind": "result", "n": 9, "text": "Front camera. Room ahead 4.6 m, ahead-left 0.7 m, ahead-right 1.1 m. Posture: normal.", "x": -4.42, "y": -2.55, "pose": "standing"}
+{"t": 23.824, "kind": "reply", "model": "claude-opus-5-6", "seconds": 2.9, "usage": [2, 247, 5596, 887], "cost": 0.010502, "searches": [], "moves": 3, "text": ""}
+{"t": 23.824, "kind": "move", "n": 10, "name": "walk", "input": {"meters": 2, "style": "normal", "note": "Walking past the box toward the table."}}
+{"t": 32.672, "kind": "result", "n": 10, "text": "Walked 1.97 m. Room ahead 2.6 m, ahead-left 2.3 m, ahead-right 1.0 m. Posture: normal.", "x": -2.43, "y": -2.63, "pose": "standing"}
+{"t": 32.672, "kind": "move", "n": 11, "name": "look", "input": {"view": "front", "note": "Checking ahead for the ball."}}
+{"t": 32.752, "kind": "result", "n": 11, "text": "Front camera. Room ahead 2.6 m, ahead-left 2.3 m, ahead-right 1.0 m. Posture: normal.", "x": -2.43, "y": -2.63, "pose": "standing"}
+{"t": 32.752, "kind": "move", "n": 12, "name": "look", "input": {"view": "left", "note": "Checking behind the box for the ball."}}
+{"t": 32.832, "kind": "result", "n": 12, "text": "Left camera. Room ahead 2.6 m, ahead-left 2.3 m, ahead-right 1.0 m. Posture: normal.", "x": -2.43, "y": -2.63, "pose": "standing"}
+{"t": 35.68, "kind": "reply", "model": "claude-opus-5-6", "seconds": 4.7, "usage": [2, 385, 6483, 1422], "cost": 0.016115, "searches": [], "moves": 2, "text": ""}
+{"t": 35.68, "kind": "move", "n": 13, "name": "turn", "input": {"degrees": 27, "note": "Red spot beyond the table; lining up to go under."}}
+{"t": 37.856, "kind": "result", "n": 13, "text": "Turned +24°. Room ahead 2.4 m, ahead-left 2.2 m, ahead-right 2.0 m. Something to duck under 2.4 m ahead. Posture: normal.", "x": -2.49, "y": -2.65, "pose": "standing"}
+{"t": 37.856, "kind": "move", "n": 14, "name": "look", "input": {"view": "front", "note": "Checking my line between the table legs."}}
+{"t": 37.936, "kind": "result", "n": 14, "text": "Front camera. Room ahead 2.4 m, ahead-left 2.2 m, ahead-right 2.0 m. Something to duck under 2.4 m ahead. Posture: normal.", "x": -2.49, "y": -2.65, "pose": "standing"}
+{"t": 39.504, "kind": "reply", "model": "claude-opus-5-6", "seconds": 2.7, "usage": [2, 198, 7905, 973], "cost": 0.010414, "searches": [], "moves": 2, "text": ""}
+{"t": 39.504, "kind": "move", "n": 15, "name": "walk", "input": {"meters": 1.7, "style": "normal", "note": "Heading for the gap between the table legs."}}
+{"t": 46.8, "kind": "result", "n": 15, "text": "Walked 1.67 m. Room ahead 0.8 m, ahead-left 1.0 m, ahead-right 0.8 m. Something to duck under 0.8 m ahead. Posture: normal.", "x": -0.94, "y": -2.09, "pose": "standing"}
+{"t": 46.8, "kind": "move", "n": 16, "name": "look", "input": {"view": "front", "note": "Checking table clearance before ducking."}}
+{"t": 46.88, "kind": "result", "n": 16, "text": "Front camera. Room ahead 0.8 m, ahead-left 1.0 m, ahead-right 0.8 m. Something to duck under 0.8 m ahead. Posture: normal.", "x": -0.94, "y": -2.09, "pose": "standing"}
+{"t": 49.152, "kind": "reply", "model": "claude-opus-5-6", "seconds": 3.7, "usage": [2, 311, 8878, 789], "cost": 0.011949, "searches": [], "moves": 3, "text": ""}
+{"t": 49.152, "kind": "move", "n": 17, "name": "turn", "input": {"degrees": -7, "note": "Centering between the far table legs."}}
+{"t": 50.304, "kind": "result", "n": 17, "text": "Turned -7°. Room ahead 0.8 m, ahead-left 1.0 m, ahead-right 0.8 m. Something to duck under 0.8 m ahead. Posture: normal.", "x": -0.95, "y": -2.08, "pose": "standing"}
+{"t": 50.304, "kind": "move", "n": 18, "name": "walk", "input": {"meters": 2, "style": "crouch", "note": "Crouching to pass under the table."}}
+{"t": 77.28, "kind": "result", "n": 18, "text": "Walked 1.97 m. Room ahead 2.9 m, ahead-left 0.6 m, ahead-right 2.0 m. Something to duck under 0.4 m ahead. Posture: crouch.", "x": 0.82, "y": -1.21, "pose": "standing"}
+{"t": 77.28, "kind": "move", "n": 19, "name": "look", "input": {"view": "front", "note": "Checking where I am and where the ball is."}}
+{"t": 77.36, "kind": "result", "n": 19, "text": "Front camera. Room ahead 2.9 m, ahead-left 0.6 m, ahead-right 2.0 m. Something to duck under 0.4 m ahead. Posture: crouch.", "x": 0.82, "y": -1.21, "pose": "standing"}
+{"t": 79.216, "kind": "reply", "model": "claude-opus-5-6", "seconds": 3.4, "usage": [2, 292, 9667, 994], "cost": 0.012751, "searches": [], "moves": 3, "text": ""}
+{"t": 79.216, "kind": "move", "n": 20, "name": "walk", "input": {"meters": 1.6, "style": "crouch", "note": "Staying low until I'm clear of the table."}}
+{"t": 93.424, "kind": "result", "n": 20, "text": "Walked 1.57 m. Room ahead 2.7 m, ahead-left 1.5 m, ahead-right 0.7 m. Posture: crouch.", "x": 2.38, "y": -1.16, "pose": "standing"}
+{"t": 93.424, "kind": "move", "n": 21, "name": "look", "input": {"view": "front", "note": "Looking for the ball near the far box."}}
+{"t": 93.504, "kind": "result", "n": 21, "text": "Front camera. Room ahead 2.7 m, ahead-left 1.5 m, ahead-right 0.7 m. Posture: crouch.", "x": 2.38, "y": -1.16, "pose": "standing"}
+{"t": 93.504, "kind": "move", "n": 22, "name": "look", "input": {"view": "left", "note": "Checking the left side past the wooden wall."}}
+{"t": 93.584, "kind": "result", "n": 22, "text": "Left camera. Room ahead 2.7 m, ahead-left 1.5 m, ahead-right 0.7 m. Posture: crouch.", "x": 2.38, "y": -1.16, "pose": "standing"}
+{"t": 95.888, "kind": "reply", "model": "claude-opus-5-6", "seconds": 4.6, "usage": [2, 445, 10661, 1470], "cost": 0.01839, "searches": [], "moves": 4, "text": ""}
+{"t": 95.888, "kind": "move", "n": 23, "name": "turn", "input": {"degrees": -5, "note": "Angling slightly right to clear the box."}}
+{"t": 96.8, "kind": "result", "n": 23, "text": "Turned -3°. Room ahead 2.7 m, ahead-left 1.5 m, ahead-right 0.6 m. Posture: crouch.", "x": 2.38, "y": -1.16, "pose": "standing"}
+{"t": 96.8, "kind": "move", "n": 24, "name": "walk", "input": {"meters": 1.7, "style": "normal", "note": "Walking between the box and the crate."}}
+{"t": 110.544, "kind": "result", "n": 24, "text": "Walked 1.67 m. Room ahead 0.9 m, ahead-left 1.0 m, ahead-right 1.0 m. Posture: crouch.", "x": 4.07, "y": -1.1, "pose": "standing"}
+{"t": 110.544, "kind": "move", "n": 25, "name": "look", "input": {"view": "front", "note": "Checking how close the ball is."}}
+{"t": 110.624, "kind": "result", "n": 25, "text": "Front camera. Room ahead 0.9 m, ahead-left 1.0 m, ahead-right 1.0 m. Posture: crouch.", "x": 4.07, "y": -1.1, "pose": "standing"}
+{"t": 110.624, "kind": "move", "n": 26, "name": "look", "input": {"view": "left", "note": "Checking for the ball beside the box."}}
+{"t": 110.704, "kind": "result", "n": 26, "text": "Left camera. Room ahead 0.9 m, ahead-left 1.0 m, ahead-right 1.0 m. Posture: crouch.", "x": 4.07, "y": -1.1, "pose": "standing"}
+{"t": 112.464, "kind": "reply", "model": "claude-opus-5-6", "seconds": 3.0, "usage": [2, 220, 12131, 1698], "cost": 0.015324, "searches": [], "moves": 2, "text": ""}
+{"t": 112.464, "kind": "move", "n": 27, "name": "walk", "input": {"meters": 0.4, "style": "normal", "note": "Pulling up alongside the ball without bumping it."}}
+{"t": 116.672, "kind": "result", "n": 27, "text": "Walked 0.37 m. Room ahead 0.6 m, ahead-left 0.8 m, ahead-right 0.6 m. Posture: crouch.", "x": 4.42, "y": -1.01, "pose": "standing"}
+{"t": 116.672, "kind": "move", "n": 28, "name": "look", "input": {"view": "left", "note": "Confirming the ball is right beside me."}}
+{"t": 116.752, "kind": "result", "n": 28, "text": "Left camera. Room ahead 0.6 m, ahead-left 0.8 m, ahead-right 0.6 m. Posture: crouch.", "x": 4.42, "y": -1.01, "pose": "standing"}
+{"t": 117.936, "kind": "reply", "model": "claude-opus-5-6", "seconds": 2.2, "usage": [2, 97, 13829, 921], "cost": 0.009319, "searches": [], "moves": 1, "text": ""}
+{"t": 117.936, "kind": "move", "n": 29, "name": "look", "input": {"view": "front", "note": "Finding the ball relative to my nose."}}
+{"t": 118.016, "kind": "result", "n": 29, "text": "Front camera. Room ahead 0.6 m, ahead-left 0.8 m, ahead-right 0.6 m. Posture: crouch.", "x": 4.42, "y": -1.01, "pose": "standing"}
+{"t": 119.424, "kind": "reply", "model": "claude-opus-5-6", "seconds": 2.5, "usage": [2, 180, 14750, 564], "cost": 0.009378, "searches": [], "moves": 2, "text": "The ball is between my two camera views, so I'll turn a little to confirm."}
+{"t": 119.424, "kind": "move", "n": 30, "name": "turn", "input": {"degrees": 40, "note": "Turning toward the ball to confirm its position."}}
+{"t": 123.536, "kind": "result", "n": 30, "text": "Turned +38°. Room ahead 0.4 m, ahead-left 1.7 m, ahead-right 0.8 m. Something to duck under 0.4 m ahead. Posture: crouch.", "x": 4.36, "y": -0.94, "pose": "standing"}
+{"t": 123.536, "kind": "move", "n": 31, "name": "look", "input": {"view": "front", "note": "Checking the ball is right here."}}
+{"t": 123.616, "kind": "result", "n": 31, "text": "Front camera. Room ahead 0.4 m, ahead-left 1.7 m, ahead-right 0.8 m. Something to duck under 0.4 m ahead. Posture: crouch.", "x": 4.36, "y": -0.94, "pose": "standing"}
+{"t": 124.672, "kind": "reply", "model": "claude-opus-5-6", "seconds": 1.9, "usage": [2, 69, 15314, 770], "cost": 0.008301, "searches": [], "moves": 1, "text": "The ball is right in front of me."}
+{"t": 124.672, "kind": "move", "n": 32, "name": "sit", "input": {"note": "Sitting down right next to the red ball."}}
+{"t": 124.672, "kind": "result", "n": 32, "text": "Sitting.", "x": 4.36, "y": -0.94, "pose": "sitting"}
+{"t": 125.568, "kind": "reply", "model": "claude-opus-5-6", "seconds": 1.7, "usage": [2, 58, 16084, 79], "cost": 0.00478, "searches": [], "moves": 1, "text": ""}
+{"t": 125.568, "kind": "move", "n": 33, "name": "done", "input": {"note": "Found the red ball and sat down beside it."}}
+{"t": 125.568, "kind": "result", "n": 33, "text": "Instruction marked complete.", "x": 4.36, "y": -0.94, "pose": "sitting"}
+{"t": 126.304, "kind": "reply", "model": "claude-opus-5-6", "seconds": 1.4, "usage": [2, 37, 16163, 72], "cost": 0.004341, "searches": [], "moves": 0, "text": "I found the red ball behind the cardboard box at the far end of the room, and I'm sitting right in front of it."}
+{"t": 126.304, "kind": "instruction_end", "moves": 33, "done": true}
+{"t": 134.464, "kind": "status_update", "text": "Status update: no new message from the person. Room ahead 0.4 m, ahead-left 1.7 m, ahead-right 0.8 m. Something to duck under 0.4 m ahead. Posture: crouch."}
+{"t": 135.424, "kind": "reply", "model": "claude-opus-5-6", "seconds": 1.7, "usage": [4, 25, 16235, 110], "cost": 0.004313, "searches": [], "moves": 0, "text": "I'm staying put, sitting by the red ball until you need me for something else."}
+{"t": 135.424, "kind": "status_update_end", "moves": 0, "done": false}
+{"t": 143.584, "kind": "status_update", "text": "Status update: no new message from the person. Room ahead 0.4 m, ahead-left 1.7 m, ahead-right 0.8 m. Something to duck under 0.4 m ahead. Posture: crouch."}
+{"t": 144.352, "kind": "reply", "model": "claude-opus-5-6", "seconds": 1.4, "usage": [4, 22, 16345, 100], "cost": 0.004225, "searches": [], "moves": 0, "text": "Still sitting by the red ball, ready for the next instruction."}
+{"t": 144.352, "kind": "status_update_end", "moves": 0, "done": false}
+{"t": 152.512, "kind": "status_update", "text": "Status update: no new message from the person. Room ahead 0.4 m, ahead-left 1.7 m, ahead-right 0.8 m. Something to duck under 0.4 m ahead. Posture: crouch."}
+{"t": 153.408, "kind": "reply", "model": "claude-opus-5-6", "seconds": 1.6, "usage": [4, 23, 16445, 97], "cost": 0.00425, "searches": [], "moves": 0, "text": "Nothing new here. I'm still next to the ball, waiting."}
+{"t": 153.408, "kind": "status_update_end", "moves": 0, "done": false}
+{"t": 161.568, "kind": "status_update", "text": "Status update: no new message from the person. Room ahead 0.4 m, ahead-left 1.7 m, ahead-right 0.8 m. Something to duck under 0.4 m ahead. Posture: crouch."}
+{"t": 162.496, "kind": "reply", "model": "claude-opus-5-6", "seconds": 1.7, "usage": [4, 14, 16542, 98], "cost": 0.004094, "searches": [], "moves": 0, "text": "I'm staying seated by the ball."}
+{"t": 162.496, "kind": "status_update_end", "moves": 0, "done": false}
+{"t": 170.656, "kind": "status_update", "text": "Status update: no new message from the person. Room ahead 0.4 m, ahead-left 1.7 m, ahead-right 0.8 m. Something to duck under 0.4 m ahead. Posture: crouch."}
+{"t": 171.584, "kind": "reply", "model": "claude-opus-5-6", "seconds": 1.7, "usage": [4, 17, 16640, 89], "cost": 0.004129, "searches": [], "moves": 0, "text": "Still here by the red ball, ready when you are."}
+{"t": 171.584, "kind": "status_update_end", "moves": 0, "done": false}
+{"t": 179.744, "kind": "status_update", "text": "Status update: no new message from the person. Room ahead 0.4 m, ahead-left 1.7 m, ahead-right 0.8 m. Something to duck under 0.4 m ahead. Posture: crouch."}
+{"t": 180.64, "kind": "reply", "model": "claude-opus-5-6", "seconds": 1.6, "usage": [4, 19, 16729, 92], "cost": 0.004202, "searches": [], "moves": 0, "text": "All quiet. I'm still sitting with the ball."}
+{"t": 180.64, "kind": "status_update_end", "moves": 0, "done": false}
+{"t": 188.8, "kind": "status_update", "text": "Status update: no new message from the person. Room ahead 0.4 m, ahead-left 1.7 m, ahead-right 0.8 m. Something to duck under 0.4 m ahead. Posture: crouch."}
+{"t": 189.696, "kind": "reply", "model": "claude-opus-5-6", "seconds": 1.6, "usage": [4, 27, 16821, 94], "cost": 0.00439, "searches": [], "moves": 0, "text": "No change: I'm sitting by the red ball and waiting for your next instruction."}
+{"t": 189.696, "kind": "status_update_end", "moves": 0, "done": false}
+{"t": 197.856, "kind": "status_update", "text": "Status update: no new message from the person. Room ahead 0.4 m, ahead-left 1.7 m, ahead-right 0.8 m. Something to duck under 0.4 m ahead. Posture: crouch."}
+{"t": 198.688, "kind": "reply", "model": "claude-opus-5-6", "seconds": 1.4, "usage": [4, 13, 16915, 102], "cost": 0.004169, "searches": [], "moves": 0, "text": "Still sitting beside the ball."}
+{"t": 198.688, "kind": "status_update_end", "moves": 0, "done": false}
