@@ -1,0 +1,23 @@
+Webots Project File version R2027a
+perspectives: 000000ff00000000fd00000002000000010000011c000002a3fc0200000001fb0000001400540065007800740045006400690074006f00720000000000000002a30000004500ffffff000000030000050b000000d9fc0100000001fb0000001a0043006f006e0073006f006c00650041006c006c0041006c006c01000000000000050b0000008700ffffff000003ed000002a300000001000000020000000100000008fc00000000
+simulationViewPerspectives: 000000ff000000010000000200000000000004000100000002010000000100
+sceneTreePerspectives: 000000ff00000001000000030000001f0000010b000000fa0100000002010000000200
+maximizedDockId: -1
+centralWidgetVisible: 1
+orthographicViewHeight: 1
+textFiles: -1
+consoles: Console:All:All
+renderingDevicePerspectives: chatgpt dog:camera wide;1;0.16;0;0
+renderingDevicePerspectives: chatgpt dog:depth;0;0.3;0;0
+renderingDevicePerspectives: chatgpt dog:left flank camera;0;0.3;0;0
+renderingDevicePerspectives: chatgpt dog:left head camera;0;0.3;0;0
+renderingDevicePerspectives: chatgpt dog:rear camera;0;0.3;0;0
+renderingDevicePerspectives: chatgpt dog:right flank camera;0;0.3;0;0
+renderingDevicePerspectives: chatgpt dog:right head camera;0;0.3;0;0
+renderingDevicePerspectives: claude dog:camera wide;1;0.16;0;0.85
+renderingDevicePerspectives: claude dog:depth;0;0.3;0;0
+renderingDevicePerspectives: claude dog:left flank camera;0;0.3;0;0
+renderingDevicePerspectives: claude dog:left head camera;0;0.3;0;0
+renderingDevicePerspectives: claude dog:rear camera;0;0.3;0;0
+renderingDevicePerspectives: claude dog:right flank camera;0;0.3;0;0
+renderingDevicePerspectives: claude dog:right head camera;0;0.3;0;0
