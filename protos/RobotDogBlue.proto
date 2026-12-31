@@ -1,0 +1,48 @@
+#VRML_SIM R2027a utf8
+# The same four-legged robot, painted blue, with a wide camera and a depth sensor added at the front.
+# Webots downloads the 3D model from its library the first time you open the world.
+# Robot dog model: Greg McKechnie (CC BY 4.0, https://creativecommons.org/licenses/by/4.0)
+
+EXTERNPROTO "RobotDogBlueBody.proto"
+
+PROTO RobotDogBlue [
+  field SFVec3f    translation    0 0 0.624
+  field SFRotation rotation       0 0 1 0
+  field SFString   name           "robot dog 2"
+  field SFString   controller     "dog_agent"
+  field MFString   controllerArgs []
+]
+{
+  RobotDogBlueBody {
+    translation IS translation
+    rotation IS rotation
+    name IS name
+    controller IS controller
+    controllerArgs IS controllerArgs
+    frontExtension [
+      Pose {
+        rotation 0.57735 -0.57735 -0.57735 -2.094395
+        children [
+          Camera {                       # what the AI sees
+            translation 0.2 0 0.03
+            rotation 0 1 0 0.3           # tilted down 0.3 rad (about 17 degrees)
+            name "camera wide"
+            fieldOfView 1.7              # 97 degrees
+            width 960
+            height 540
+            antiAliasing TRUE
+          }
+          RangeFinder {                  # distances, so the dog stops before it walks into something
+            translation 0.2 0 0.03
+            rotation 0 1 0 0.3
+            name "depth"
+            fieldOfView 1.7
+            width 160
+            height 90
+            maxRange 6
+          }
+        ]
+      }
+    ]
+  }
+}
